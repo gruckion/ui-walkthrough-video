@@ -2,7 +2,7 @@
 // ElevenLabs can run, without loading koffi or the audio.cpp library.
 
 export const KOKORO_MODEL_ID = 'kokoro-82m';
-export const KOKORO_DEFAULT_VOICE = 'am_liam';
+export const KOKORO_DEFAULT_VOICE = 'af_heart';
 // The first letter is the accent or language (a: American English, b: British English, e: Spanish,
 // f: French, h: Hindi, i: Italian, p: Brazilian Portuguese); the second is f (female) or m (male).
 export const KOKORO_VOICES: readonly string[] = [
