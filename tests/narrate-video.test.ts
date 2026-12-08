@@ -37,11 +37,11 @@ function dryRun(plan: unknown, { env = {}, scripts = SCRIPTS }: { readonly env?:
 const segments = [{ start: 0.5, end: 2, text: 'One line.' }];
 
 describe('choosing the voice', () => {
-  test('a plan with no provider fields uses Kokoro with am_liam', () => {
+  test('a plan with no provider fields uses Kokoro with af_heart', () => {
     const run = dryRun({ segments });
     assert.equal(run.status, 0, run.stderr);
     assert.equal(run.summary?.provider, 'kokoro');
-    assert.equal(run.summary?.voice, 'am_liam');
+    assert.equal(run.summary?.voice, 'af_heart');
   });
 
   test('an older plan with voice_id uses ElevenLabs with that voice', () => {
